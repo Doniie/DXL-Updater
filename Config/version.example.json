@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "file": "YourPlugin.dll",
+  "download_url": "https://github.com/OWNER/REPOSITORY/releases/download/v1.0.0/YourPlugin.dll",
+  "sha256": "REPLACE_WITH_64_HEX_CHARACTERS"
+}
