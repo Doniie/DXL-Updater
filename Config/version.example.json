@@ -1,6 +1,15 @@
 {
   "version": "1.0.0",
-  "file": "YourPlugin.dll",
-  "download_url": "https://github.com/OWNER/REPOSITORY/releases/download/v1.0.0/YourPlugin.dll",
-  "sha256": "REPLACE_WITH_64_HEX_CHARACTERS"
+  "files": [
+    {
+      "name": "iDNK.dll",
+      "url": "https://raw.githubusercontent.com/Doniie/DXL-Updater/main/DLL/iDNK.dll",
+      "sha256": "087194FD81F1ADB03441FA96C3FA1BD5B6A5CFB83F0D9EB957AE47FEAC319ECA"
+    },
+    {
+      "name": "DC.DNK",
+      "url": "https://raw.githubusercontent.com/Doniie/DXL-Updater/main/DLL/DC.DNK",
+      "sha256": "77C802361E1B599F773FC76BC05F01C30AD317980B870387753B99CE8528A426"
+    }
+  ]
 }
